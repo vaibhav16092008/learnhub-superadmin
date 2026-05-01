@@ -1,3 +1,8 @@
+"use client";
+
+import StepperForm from "@/components/form/StepperForm";
+import { formConfig } from "@/config/formConfig";
+
 // app/admin/page.tsx (Dashboard Page)
 export default function AdminDashboard() {
   const stats = [
@@ -18,6 +23,10 @@ export default function AdminDashboard() {
     { name: "Metropolitan School", date: "3 days ago", status: "approved" },
     { name: "Oxford International", date: "5 days ago", status: "pending" },
   ];
+  const handleFormComplete = (data: any) => {
+    console.log("Form completed with data:", data);
+    // You can add additional logic here like redirecting or showing a success modal
+  };
 
   return (
     <div className="space-y-6">
@@ -48,6 +57,7 @@ export default function AdminDashboard() {
           </div>
         ))}
       </div>
+      <StepperForm config={formConfig} onComplete={handleFormComplete} />
 
       {/* Recent Activity & Charts */}
       <div className="grid gap-6 lg:grid-cols-2">

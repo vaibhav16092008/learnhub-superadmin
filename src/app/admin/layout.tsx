@@ -1,9 +1,8 @@
-// app/admin/layout.tsx (Admin Layout with Sidebar + Navbar)
 "use client";
 
 import { useState } from "react";
-import Sidebar from "@/components/Sidebar";
-import Navbar from "@/components/Navbar";
+import Sidebar from "@/components/layout/Sidebar";
+import Navbar from "@/components/layout/Navbar";
 
 export default function AdminLayout({
   children,
